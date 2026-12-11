@@ -1,0 +1,13 @@
+husk
+Copyright 2026 Abraar
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product embeds software developed by Anchore, Inc.:
+  - Syft  (https://github.com/anchore/syft)  - Apache-2.0
+  - Grype (https://github.com/anchore/grype) - Apache-2.0
+  Copyright Anchore, Inc.
+
+It also includes other third-party components. Their licenses and notices
+are listed in the third_party_licenses/ directory shipped with each release
+archive.
